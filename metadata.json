@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Storefront",
+  "description": "A comprehensive e-commerce storefront with interactive product management, full cart checkout flow, order history, and an administrative dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
